@@ -7,7 +7,7 @@ print(z * w)
 print(z / w)
 print(z.conjugate())
 print(w.conjugate())
-print(abs(z))
+print(abs(z)) # Magnitude of z 
 print(abs(w))
 print(z.real, z.imag)
 print(w.real, w.imag)
